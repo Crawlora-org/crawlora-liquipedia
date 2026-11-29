@@ -2,11 +2,11 @@
   "api_path_prefix": "/liquipedia/",
   "async_class_name": "AsyncLiquipediaClient",
   "class_name": "LiquipediaClient",
-  "contract_revision": "sha256:fb7e59b76f3ad34121322924359d88530fde7dff2df2189e1a35c59f2da3af81",
+  "contract_revision": "sha256:60a5ba71c3dda987f49c43acb2cecfa5420171e78effc559476a8d79f48e2cd1",
   "display_name": "Liquipedia",
   "general_sdk_version": "1.50.0-sdk.1",
   "golang_module_name": "github.com/Crawlora-org/crawlora-liquipedia",
-  "golang_version": "0.3.0",
+  "golang_version": "0.4.0",
   "group_name": "liquipedia",
   "java_description": "Java client for Crawlora's hosted Liquipedia API, with wiki discovery, pages, search, categories, recent changes, links, and backlinks. Requires a Crawlora API key.",
   "maven_artifact_id": "crawlora-liquipedia",
@@ -18,6 +18,13 @@
   "platform": "liquipedia",
   "python_name": "crawlora-liquipedia",
   "releases": [
+    {
+      "changes": [
+        "Updated operation contracts: liquipedia-all-pages, liquipedia-backlinks, liquipedia-categories, liquipedia-category-members, liquipedia-embeddedin, liquipedia-enums, liquipedia-links, liquipedia-page, liquipedia-prefix-search, liquipedia-recent-changes, liquipedia-search, liquipedia-tags, liquipedia-wikitext."
+      ],
+      "date": "2026-11-29",
+      "version": "0.4.0"
+    },
     {
       "changes": [
         "Added operations: liquipedia-embeddedin, liquipedia-wikitext.",
@@ -46,6 +53,6 @@
   "ruby_gem_name": "crawlora-liquipedia",
   "rust_crate_name": "crawlora-liquipedia",
   "rust_module_name": "crawlora_liquipedia",
-  "source_contract_sha256": "1d6af70a0415e56053fae7b6726ac9e4bba15bda75f47fcefdf0c00ba72a1ec3",
-  "version": "0.3.0"
+  "source_contract_sha256": "1bd4a5a5016d82f4e03982650091822d9fd32cb21ffb925df507fba88b609922",
+  "version": "0.4.0"
 }

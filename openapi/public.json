@@ -74,7 +74,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Source page title to start enumeration from",
@@ -281,13 +282,15 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Target page title; mutually exclusive with blpageid",
             "in": "query",
             "name": "bltitle",
-            "type": "string"
+            "type": "string",
+            "x-example": "Natus_Vincere"
           },
           {
             "description": "Target page ID; mutually exclusive with bltitle",
@@ -422,7 +425,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "First category title to enumerate from",
@@ -568,13 +572,15 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Category title including Category:; mutually exclusive with cmpageid",
             "in": "query",
             "name": "cmtitle",
-            "type": "string"
+            "type": "string",
+            "x-example": "Category:Teams"
           },
           {
             "description": "Category page ID; mutually exclusive with cmtitle",
@@ -775,13 +781,15 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Transcluded page title such as Template:Infobox league; mutually exclusive with eipageid",
             "in": "query",
             "name": "eititle",
-            "type": "string"
+            "type": "string",
+            "x-example": "Template:Infobox_league"
           },
           {
             "description": "Transcluded page ID; mutually exclusive with eititle",
@@ -910,7 +918,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           }
         ],
         "produces": [
@@ -984,7 +993,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "collectionFormat": "multi",
@@ -994,7 +1004,8 @@
               "type": "string"
             },
             "name": "titles",
-            "type": "array"
+            "type": "array",
+            "x-example": "Natus_Vincere"
           },
           {
             "collectionFormat": "multi",
@@ -1142,13 +1153,15 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Source page title; mutually exclusive with pageid and oldid",
             "in": "query",
             "name": "page",
-            "type": "string"
+            "type": "string",
+            "x-example": "Natus_Vincere"
           },
           {
             "description": "Source page ID; mutually exclusive with page and oldid",
@@ -1247,14 +1260,16 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Required source prefix-search input",
             "in": "query",
             "name": "pssearch",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "BLAST"
           },
           {
             "collectionFormat": "csv",
@@ -1372,7 +1387,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "Source timestamp lower bound",
@@ -1590,14 +1606,16 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "description": "MediaWiki search query",
             "in": "query",
             "name": "q",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "Major"
           },
           {
             "collectionFormat": "multi",
@@ -1811,7 +1829,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "collectionFormat": "csv",
@@ -1974,7 +1993,8 @@
             "in": "query",
             "name": "wiki",
             "required": true,
-            "type": "string"
+            "type": "string",
+            "x-example": "counterstrike"
           },
           {
             "collectionFormat": "multi",
@@ -1984,7 +2004,8 @@
               "type": "string"
             },
             "name": "titles",
-            "type": "array"
+            "type": "array",
+            "x-example": "Natus_Vincere"
           },
           {
             "collectionFormat": "multi",

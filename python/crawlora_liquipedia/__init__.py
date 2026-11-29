@@ -6,10 +6,10 @@ from .operations import OPERATION_COUNT, OPERATION_IDS, PLATFORM
 
 Client = LiquipediaClient
 AsyncClient = AsyncLiquipediaClient
-__version__ = '0.3.0'
+__version__ = '0.4.0'
 DISPLAY_NAME = 'Liquipedia'
 PLATFORM = 'liquipedia'
-CONTRACT_REVISION = 'sha256:fb7e59b76f3ad34121322924359d88530fde7dff2df2189e1a35c59f2da3af81'
+CONTRACT_REVISION = 'sha256:60a5ba71c3dda987f49c43acb2cecfa5420171e78effc559476a8d79f48e2cd1'
 
 __all__ = [
     "LiquipediaClient", "AsyncLiquipediaClient", "Client", "AsyncClient",

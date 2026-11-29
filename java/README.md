@@ -8,7 +8,7 @@ The official Java client for Crawlora's hosted Liquipedia API. It exposes 14 end
 <dependency>
   <groupId>net.crawlora</groupId>
   <artifactId>crawlora-liquipedia</artifactId>
-  <version>0.3.0</version>
+  <version>0.4.0</version>
 </dependency>
 ```
 

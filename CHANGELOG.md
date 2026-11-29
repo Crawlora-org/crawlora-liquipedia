@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-11-29
+
+- Updated operation contracts: liquipedia-all-pages, liquipedia-backlinks, liquipedia-categories, liquipedia-category-members, liquipedia-embeddedin, liquipedia-enums, liquipedia-links, liquipedia-page, liquipedia-prefix-search, liquipedia-recent-changes, liquipedia-search, liquipedia-tags, liquipedia-wikitext.
+
 ## 0.3.0 — 2026-11-27
 
 - Added operations: liquipedia-embeddedin, liquipedia-wikitext.
