@@ -1,6 +1,6 @@
 {
   "name": "crawlora/liquipedia",
-  "description": "Crawlora Liquipedia API client with 14 endpoints for wiki discovery, pages, search, categories, recent changes, links, and backlinks",
+  "description": "PHP client for Crawlora's hosted Liquipedia API. Access wiki discovery, pages, search, categories, recent changes, links, and backlinks.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -42,6 +42,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-liquipedia",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-liquipedia/blob/main/php/README.md"
   }
 }

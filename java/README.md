@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted Liquipedia API. It exposes 14 endpoints covering wiki discovery, pages, search, categories, recent changes, links, and backlinks. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-java-pricing)
+
 ## Install
 
 ```xml

@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Liquipedia API at `https://api.crawlora.net/api/v1`. It exposes 14 endpoints covering wiki discovery, pages, search, categories, recent changes, links, and backlinks; it does not call or scrape Liquipedia directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-ruby-pricing)
+
 ## Install
 
 ```ruby
