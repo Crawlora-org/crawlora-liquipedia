@@ -8,7 +8,7 @@
   <version>0.4.0</version>
   <packaging>jar</packaging>
   <name>Crawlora Liquipedia Java Client</name>
-  <description>Java client for Crawlora's hosted Liquipedia API, with wiki discovery, pages, search, categories, recent changes, links, and backlinks. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted Liquipedia API. Access wiki discovery, pages, search, categories, recent changes, links, and backlinks. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=liquipedia-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=liquipedia-java-organization-homepage</organizationUrl></developer></developers>

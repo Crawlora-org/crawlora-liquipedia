@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Liquipedia API at `https://api.crawlora.net/api/v1`. It exposes 14 endpoints covering wiki discovery, pages, search, categories, recent changes, links, and backlinks. It does not call or scrape Liquipedia directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=liquipedia-php-pricing)
+
 ## Install
 
 ```sh
